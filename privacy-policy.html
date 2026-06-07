@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>SmartStitch — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #FDFCFA;
+    --ink: #17181C;
+    --muted: #474C58;
+    --rule: #E5E0D6;
+    --accent: #C026A8;
+    --chip: #F1ECE3;
+    --grad: linear-gradient(90deg, #8B5CF6 0%, #EC4899 55%, #FB7185 100%);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15161A;
+      --ink: #ECEAE6;
+      --muted: #A2A7B3;
+      --rule: #2C2E36;
+      --accent: #F49AD6;
+      --chip: #24262E;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar { height: 5px; background: var(--grad); }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  .mark {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 15px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 40px;
+  }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 40px; line-height: 1.12;
+    margin: 0 0 10px; letter-spacing: -0.01em;
+  }
+  h1::after {
+    content: ""; display: block; width: 96px; height: 5px;
+    margin-top: 18px; border-radius: 3px; background: var(--grad);
+  }
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 24px; line-height: 1.25;
+    margin: 52px 0 14px; letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 18px; }
+  ul { margin: 0 0 18px; padding-left: 22px; }
+  li { margin: 0 0 12px; }
+  li::marker { color: var(--accent); }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  strong { font-weight: 600; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+  code {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 0.88em; background: var(--chip); padding: 1px 5px; border-radius: 4px;
+  }
+  /* the Developer / Contact / Effective date block at top */
+  h1 + p { color: var(--ink); font-size: 16px; line-height: 1.6; margin-top: 18px; }
+  table { border-collapse: collapse; width: 100%; margin: 0 0 20px; font-size: 15px; }
+  th, td { border: 1px solid var(--rule); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--chip); font-family: "Fraunces", Georgia, serif; }
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    h1 { font-size: 32px; }
+    .wrap { padding: 40px 20px 72px; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar"></div>
+  <div class="wrap">
+    <div class="mark">SmartStitch</div>
+    <h1>SmartStitch — Privacy Policy</h1>
+<p><strong>Effective date:</strong> June 7, 2026<br>
+<strong>Developer:</strong> Mehul Patel (individual developer)<br>
+<strong>Contact:</strong> mehulptl@gmail.com</p>
+<h2>Our approach</h2>
+<p>SmartStitch is built to keep your photos on your device. We do not run ads, we do not sell
+your data, and we do not track you across other apps or services. Most of the app works fully
+offline.</p>
+<h2>The short version</h2>
+<ul>
+<li>Your photos — the actual images — <strong>never leave your device.</strong></li>
+<li>The manual <strong>Create Collage</strong> flow is <strong>100% on-device.</strong> It makes no network connection
+  and sends nothing anywhere.</li>
+<li>The optional <strong>AI Auto Collage</strong> feature sends only non-identifying <em>information about</em> your
+  photos (never the photos themselves) to our server and to OpenAI, solely to compute a
+  layout. Details below.</li>
+<li>Your account is <strong>anonymous</strong> — a random ID with no name, email, or other personal details.</li>
+</ul>
+<h2>What stays on your device</h2>
+<p>The following is stored only on your device and is never transmitted:</p>
+<ul>
+<li>The photos you select (the image pixels themselves).</li>
+<li>Photo references (Apple PhotoKit local identifiers) used to remember which photos are in a
+  project.</li>
+<li>Downsized cached copies of your photos and a preview thumbnail per project.</li>
+<li>Your project settings, layouts, and any text, stickers, or filters you add.</li>
+<li>Anonymous session tokens, stored securely in the iOS Keychain and kept on this device only —
+  they are not synced to iCloud Keychain.</li>
+</ul>
+<h2>What is sent when you use AI Auto Collage (opt-in)</h2>
+<p>AI Auto Collage is optional. When you use it, the app analyzes your selected photos <strong>on your
+device</strong> and sends only the resulting <em>derived information</em> — not the images — to our server,
+which forwards it to OpenAI to generate a layout. The information sent is:</p>
+<p>orientation, aspect ratio, number of faces, face bounding-box coordinates, a quality score,
+scene tags, a similarity-grouping ID, and crop suggestions (a focus point and zoom value) —
+plus layout constraints such as the allowed layout templates and page count.</p>
+<p>This information does not include your photos, your name, your email, your location, or any
+device advertising identifier. The face data is limited to counts and rectangular coordinates;
+it is <strong>not</strong> a facial-recognition template and is not used to identify any individual.</p>
+<h2>Who processes your information, and why</h2>
+<ul>
+<li><strong>Supabase</strong> (our backend hosting and database provider), hosted in the United States — East
+  US (Ohio, <code>us-east-2</code>). Supabase hosts the function that receives the derived information and passes
+  it to OpenAI, and stores your anonymous account record and a usage counter. The function
+  returns the layout and writes only the usage counter to the database. The function does not log
+  or store the photo-derived information itself.</li>
+<li><strong>OpenAI</strong> (AI layout generation). OpenAI receives the derived information to compute your
+  collage layout and returns the result. Per OpenAI's API policy, data sent through the API is
+  not used to train their models, and is retained for up to 30 days for abuse monitoring and
+  then deleted, unless they are legally required to keep it longer. See OpenAI's API/enterprise
+  privacy documentation at <a href="https://openai.com/enterprise-privacy/">https://openai.com/enterprise-privacy/</a>.</li>
+<li><strong>Apple</strong> distributes the app through the App Store. Your photos are read on your device
+  through Apple PhotoKit and are not sent to Apple by this app. The app is free today and
+  collects no payment data; if paid features are added later, Apple will process those payments.</li>
+</ul>
+<h2>Your anonymous account</h2>
+<p>To provide the AI feature and enforce usage limits, the app creates an anonymous account
+identified by a randomly generated ID (a UUID). This ID is not linked to your name, email,
+phone number, or any real-world identity. We store this ID together with a usage counter (a
+daily count and timestamps) to manage free-tier limits.</p>
+<h2>Data retention</h2>
+<ul>
+<li><strong>On your device:</strong> kept until you delete the project or the app.</li>
+<li><strong>OpenAI:</strong> up to 30 days for abuse monitoring, then deleted (see above).</li>
+<li><strong>Our backend (Supabase):</strong> your anonymous account record and daily usage counter are
+  automatically deleted after 180 days of inactivity. You can also request deletion sooner at
+  any time (see "Your choices and rights" below).</li>
+</ul>
+<h2>Your choices and rights</h2>
+<ul>
+<li>You can avoid all data transmission by using the manual <strong>Create Collage</strong> flow, which is
+  fully offline.</li>
+<li>You can delete your on-device data at any time by deleting projects or uninstalling the app.</li>
+<li>Because your account is anonymous, we may be unable to locate data tied to a specific person.
+  To request deletion of the anonymous record associated with your device, email
+  mehulptl@gmail.com.</li>
+<li>Depending on where you live, you may have rights to access, correct, delete, or restrict
+  processing of your personal data (for example under the EU/UK GDPR or the California CCPA/CPRA),
+  and the right not to be discriminated against for exercising them. We do not sell or share
+  personal information for cross-context behavioral advertising. To exercise any right, contact
+  mehulptl@gmail.com.</li>
+</ul>
+<h2>Children's privacy</h2>
+<p>SmartStitch is not directed to children under 13 (or the equivalent minimum age in your region),
+and we do not knowingly collect personal information from children. Collages may contain photos
+of children that you choose to include; those photos remain on your device, and the only
+information transmitted in the AI flow is the non-identifying derived data described above. If
+you believe a child has provided us personal information, contact mehulptl@gmail.com.</p>
+<h2>Security</h2>
+<p>Session tokens are stored in the iOS Keychain. Network requests use encrypted connections
+(HTTPS/TLS). No system is perfectly secure, but we take reasonable measures to protect your
+information.</p>
+<h2>International users</h2>
+<p>Our backend processing occurs in the United States (East US, Ohio). If you use the app from
+outside the United States, the limited derived information described above is processed in the
+United States and by OpenAI under the terms referenced above.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy as the app evolves. Material changes will be reflected by updating the
+effective date above and, where appropriate, an in-app notice.</p>
+<h2>Contact</h2>
+<p>Mehul Patel — mehulptl@gmail.com</p>
+  </div>
+</body>
+</html>
